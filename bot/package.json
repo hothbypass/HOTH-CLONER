@@ -1,0 +1,22 @@
+{
+  "name": "hothcloner-bot",
+  "version": "1.0.0",
+  "description": "HOTH CLONER — Bot Component",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts"
+  },
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.0",
+    "typescript": "^5.9.3",
+    "tsx": "^4.19.1"
+  }
+}

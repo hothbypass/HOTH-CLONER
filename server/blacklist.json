@@ -1,0 +1,20 @@
+[
+  {
+    "guild_id": "987654321098765432",
+    "reason": "local test",
+    "added_by": "admin#0000",
+    "created_at": "2026-07-08T02:45:37.499Z"
+  },
+  {
+    "guild_id": "1524165034509471824",
+    "reason": "Sem motivo especificado",
+    "added_by": "tr33network",
+    "created_at": "2026-07-08T04:49:41.689Z"
+  },
+  {
+    "guild_id": "1305179128793792617",
+    "reason": "Sem motivo especificado",
+    "added_by": "tr33network",
+    "created_at": "2026-07-08T04:49:59.521Z"
+  }
+]
